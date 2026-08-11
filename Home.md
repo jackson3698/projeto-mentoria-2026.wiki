@@ -13,6 +13,7 @@ Este projeto foi desenvolvido para a mentoria/curso de testes de software, com f
 - [05. CI do Projeto](05-ci-do-projeto)
 - [06. Plano de Testes](06-plano-de-testes)
 - [07. Casos de Teste](07-casos-de-teste)
+- [08. Bugs Conhecidos](08-bugs-conhecidos)
 
 ## Resumo rápido
 
