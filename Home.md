@@ -7,12 +7,12 @@ Este projeto foi desenvolvido para a mentoria/curso de testes de software, com f
 ## Índice
 
 - [01. Visão do Sistema](01-visao-do-sistema)
-- [02. Endpoints da API](02-endpoints-da-api.md)
-- [03. Regras de Negócio](03-regras-de-negocio.md)
-- [04. Testes da API](04-testes-da-api.md)
-- [05. CI do Projeto](05-ci-do-projeto.md)
-- [06. Plano de Testes](06-plano-de-testes.md)
-- [07. Casos de Teste](07-casos-de-teste.md)
+- [02. Endpoints da API](02-endpoints-da-api)
+- [03. Regras de Negócio](03-regras-de-negocio)
+- [04. Testes da API](04-testes-da-api)
+- [05. CI do Projeto](05-ci-do-projeto)
+- [06. Plano de Testes](06-plano-de-testes)
+- [07. Casos de Teste](07-casos-de-teste)
 
 ## Resumo rápido
 
