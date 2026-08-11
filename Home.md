@@ -6,7 +6,7 @@ Este projeto foi desenvolvido para a mentoria/curso de testes de software, com f
 
 ## Índice
 
-- [01. Visão do Sistema](01-visao-do-sistema.md)
+- [01. Visão do Sistema](01-visao-do-sistema)
 - [02. Endpoints da API](02-endpoints-da-api.md)
 - [03. Regras de Negócio](03-regras-de-negocio.md)
 - [04. Testes da API](04-testes-da-api.md)
